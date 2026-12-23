@@ -1,15 +1,21 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio Web</title>
+    <title>Luis Eduardo — Desarrollador Web Frontend | Portafolio</title>
+    <meta
+      name="description"
+      content="Portafolio profesional de Luis Eduardo, Desarrollador Web Frontend. Proyectos, servicios y desarrollo de interfaces modernas con HTML, CSS, JavaScript y React."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    href="https://fonts.googleapis.com/css2?family=AR+One+Sans:wght@400..700&display=swap"
-    rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=AR+One+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/styles.css" />
-    <link rel="stylesheet" href="/css/normalize.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -34,277 +40,250 @@
     </header>
 
     <!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
-    <section class="hero" id="inicio">
-      <div class="hero-content">
-        <div class="profile-circle">
-          <img src="/images/lu.PNG" alt="Foto de LUIS EDUARDO" />
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <div class="profile-circle">
+            <img src="images/lu.PNG" alt="Foto de LUIS EDUARDO" />
+          </div>
+          <h1>Hola,soy <span>LUIS EDUARDO</span></h1>
+          <p class="hero-tagline">Desarrollador Web Frontend</p>
+          <p>
+            Apasionado por el diseño, la tecnología y el desarrollo de
+            experiencias digitales. Me especializo en crear sitios web modernos,
+            funcionales y optimizados, utilizando tecnologías como HTML, CSS,
+            JavaScript, React, Angular y Node.js. Mi objetivo es transformar ideas
+            en soluciones creativas que generen impacto real.
+          </p>
+          <a href="#contacto" class="btn">Solicitar CV</a>
         </div>
-        <h1>Hola,soy <span>LUIS EDUARDO</span></h1>
-        <h3>Desarrollador Web Frontend</h3>
-        <p>
-          Apasionado por el diseño, la tecnología y el desarrollo de
-          experiencias digitales. Me especializo en crear sitios web modernos,
-          funcionales y optimizados, utilizando tecnologías como HTML, CSS,
-          JavaScript, React, Angular y Node.js. Mi objetivo es transformar ideas
-          en soluciones creativas que generen impacto real.
+      </section>
+
+      <section class="acerca" id="acerca">
+        <div class="acerca-content">
+          <div class="acerca-de-mi">
+            <h2>Acerca de <span>Mí</span></h2>
+            <h3>Yo soy un <span>Frontend Developer</span></h3>
+            <p>
+              Soy un Frontend Developer apasionado por el diseño y la tecnología.
+              Me enfoco en crear experiencias web intuitivas, atractivas y
+              funcionales, combinando estética con rendimiento. A lo largo de mi
+              trayectoria, he desarrollado habilidades sólidas en HTML, CSS y
+              JavaScript, además de trabajar con frameworks modernos como React y
+              Angular. Mi objetivo es aportar soluciones que mejoren la usabilidad
+              y accesibilidad, logrando productos digitales que impacten
+              positivamente en los usuarios. Disfruto colaborar con equipos
+              creativos, enfrentar nuevos retos y mantenerme en constante
+              aprendizaje para estar al día con las tendencias y tecnologías del
+              desarrollo web.
+            </p>
+          </div>
+          <div class="skills">
+            <h3>Habilidades</h3>
+            <ul class="content-skills">
+              <li class="item-skill">
+                <i class="fab fa-html5"></i>
+                <span>HTML</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-js-square"></i>
+                <span>JavaScript</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-node-js"></i>
+                <span>NodeJS</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-git-alt"></i>
+                <span>Git</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-react"></i>
+                <span>React</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-vuejs"></i>
+                <span>VueJS</span>
+              </li>
+              <li class="item-skill">
+                <i class="si si-mongodb mongodb-color"></i>
+                <span>MongoDB</span>
+              </li>
+              <li class="item-skill">
+                <i class="fas fa-database"></i>
+                <span>PostgreSQL</span>
+              </li>
+              <li class="item-skill">
+                <i class="fab fa-docker"></i>
+                <span>Docker</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="acerca-img">
+          <img src="images/photo-profile.png" alt="Foto perfil" />
+        </div>
+      </section>
+
+      <section class="services" id="servicios">
+        <h2 class="heading">Mis <span>Servicios</span></h2>
+        <p class="heading-description">
+          Servicios especializados en desarrollo web frontend, interfaces de usuario interactivas y aplicaciones móviles optimizadas para rendimiento y accesibilidad.
         </p>
-        <a href="#" class="btn" download>Descargar CV</a>
-      </div>
-    </section>
 
-    <section class="acerca" id="acerca">
-      <div class="acerca-content">
-        <div class="acerca-de-mi">
-          <h2>Acerca de <span>Mí</span></h2>
-          <h3>Yo soy un <span>Frontend Developer</span></h3>
-          <p>
-            Soy un Frontend Developer apasionado por el diseño y la tecnología.
-            Me enfoco en crear experiencias web intuitivas, atractivas y
-            funcionales, combinando estética con rendimiento. A lo largo de mi
-            trayectoria, he desarrollado habilidades sólidas en HTML, CSS y
-            JavaScript, además de trabajar con frameworks modernos como React y
-            Angular. Mi objetivo es aportar soluciones que mejoren la usabilidad
-            y accesibilidad, logrando productos digitales que impacten
-            positivamente en los usuarios. Disfruto colaborar con equipos
-            creativos, enfrentar nuevos retos y mantenerme en constante
-            aprendizaje para estar al día con las tendencias y tecnologías del
-            desarrollo web.
-          </p>
+        <div class="services-content">
+          <article class="service-item">
+            <i class="bx bx-code"></i>
+            <h3>Desarrollador Web</h3>
+            <p>
+              Construyo sitios web responsivos y eficientes utilizando las últimas
+              tecnologías y mejores prácticas en el desarrollo frontend.
+            </p>
+            <a href="#contacto" class="btn-now"
+              >Contacta Ahora <i class="bx bx-right-arrow-alt"></i
+            ></a>
+          </article>
+
+          <article class="service-item">
+            <i class="bx bx-paint"></i>
+            <h3>Diseño UI/UX</h3>
+            <p>
+              Creo interfaces de usuario intuitivas y atractivas, asegurando una
+              experiencia de usuario fluida y agradable.
+            </p>
+            <a href="#contacto" class="btn-now"
+              >Contacta Ahora <i class="bx bx-right-arrow-alt"></i
+            ></a>
+          </article>
+
+          <article class="service-item">
+            <i class="bx bx-mobile-alt"></i>
+            <h3>Desarrollo Móvil</h3>
+            <p>
+              Desarrollo aplicaciones móviles híbridas que funcionan perfectamente
+              en diferentes dispositivos y plataformas.
+            </p>
+            <a href="#contacto" class="btn-now"
+              >Contacta Ahora <i class="bx bx-right-arrow-alt"></i
+            ></a>
+          </article>
         </div>
-        <div class="skills">
-          <h3>Habilidades</h3>
-          <div class="content-skills">
-            <div class="item-skill">
-              <i class="fab fa-html5"></i>
-              <span>HTML</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-css3-alt"></i>
-              <span>CSS</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-js-square"></i>
-              <span>JavaScript</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-node-js"></i>
-              <span>NodeJS</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-git-alt"></i>
-              <span>Git</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-github"></i>
-              <span>GitHub</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-react"></i>
-              <span>React</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-vuejs"></i>
-              <span>VueJS</span>
-            </div>
-            <div class="item-skill">
-              <i
-                class="si si-mongodb"
-                style="color: #47a248; font-size: 40px"
-              ></i>
-              <span>MongoDB</span>
-            </div>
-            <div class="item-skill">
-              <i class="fas fa-database"></i>
-              <span>PostgreSQL</span>
-            </div>
-            <div class="item-skill">
-              <i class="fab fa-docker"></i>
-              <span>Docker</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="acerca-img">
-        <img src="images/photo-profile.png" alt="Foto perfil" />
-      </div>
-    </section>
+      </section>
 
-    <section class="services" id="services">
-      <h2 class="heading">Mis <span>Servicios</span></h2>
-      <p class="heading-description">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit quas fuga
-        ea molestiae corporis! Accusantium, doloremque eum tempora nulla
-        officia, numquam obcaecati repellat rerum ipsa quis impedit soluta,
-        porro a.
-      </p>
+      <section class="contact" id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Tienes un proyecto en mente? ¡Hablemos!</p>
 
-      <div class="services-content">
-        <div class="service-item">
-          <i class="bx bx-code"></i>
-          <h3>Desarrollador Web</h3>
-          <p>
-            Construyo sitios web responsivos y eficientes utilizando las últimas
-            tecnologías y mejores prácticas en el desarrollo frontend.
-          </p>
-          <a href="" class="btn-now"
-            >Contacta Ahora <i class="bx bx-right-arrow-alt"></i
-          ></a>
-        </div>
-
-        <div class="service-item">
-          <i class="bx bx-paint"></i>
-          <h3>Diseño UI/UX</h3>
-          <p>
-            Creo interfaces de usuario intuitivas y atractivas, asegurando una
-            experiencia de usuario fluida y agradable.
-          </p>
-          <a href="" class="btn-now"
-            >Contacta Ahora <i class="bx bx-right-arrow-alt"></i
-          ></a>
-        </div>
-
-        <div class="service-item">
-          <i class="bx bx-mobile-alt"></i>
-          <h3>Desarrollo Móvil</h3>
-          <p>
-            Desarrollo aplicaciones móviles híbridas que funcionan perfectamente
-            en diferentes dispositivos y plataformas.
-          </p>
-          <a href="" class="btn-now"
-            >Contacta Ahora <i class="bx bx-right-arrow-alt"></i
-          ></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>Contacto</h2>
-      <p>¿Tienes un proyecto en mente? ¡Hablemos!</p>
-
-      <section class="contact-container">
-        <!-- Información de contacto MEJORADA -->
-        <article class="contact-info">
-          <div class="contact-header">
-            <h3>Información de Contacto</h3>
-            <p>¡Estoy disponible para nuevos proyectos y oportunidades!</p>
-          </div>
-
-          <div class="contact-details">
-            <!-- Email -->
-            <div class="contact-item">
-              <div class="contact-icon">
-                <i class="bx bx-envelope"></i>
-              </div>
-              <div class="contact-content">
-                <h4>Email</h4>
-                <a href="mailto:luis.eduardo@ejemplo.com" class="contact-link">
-                  luis.eduardo@ejemplo.com
-                </a>
-                <span class="contact-response">Respuesta en 24h</span>
-              </div>
+        <div class="contact-container">
+          <!-- Información de contacto -->
+          <article class="contact-info">
+            <div class="contact-header">
+              <h3>Información de Contacto</h3>
+              <p>¡Estoy disponible para nuevos proyectos y oportunidades!</p>
             </div>
 
-            <!-- Teléfono -->
-            <div class="contact-item">
-              <div class="contact-icon">
-                <i class="bx bx-phone"></i>
-              </div>
-              <div class="contact-content">
-                <h4>Teléfono / WhatsApp</h4>
-                <a href="tel:+1234567890" class="contact-link">
-                  +123 456 7890
-                </a>
-                <span class="contact-response">Disponible de 9am - 6pm</span>
-              </div>
-            </div>
-
-            <!-- Ubicación -->
-            <div class="contact-item">
-              <div class="contact-icon">
-                <i class="bx bx-map"></i>
-              </div>
-              <div class="contact-content">
-                <h4>Ubicación</h4>
-                <span class="contact-text">Ciudad, País</span>
-                <span class="contact-timezone">Zona Horaria: GMT-5</span>
-              </div>
-            </div>
-
-            <!-- Redes Sociales -->
-            <div class="contact-item">
-              <div class="contact-icon">
-                <i class="bx bx-share-alt"></i>
-              </div>
-              <div class="contact-content">
-                <h4>Redes Sociales</h4>
-                <div class="social-links">
-                  <a href="#" class="social-link" aria-label="LinkedIn">
-                    <i class="bx bxl-linkedin"></i>
-                  </a>
-                  <a href="#" class="social-link" aria-label="GitHub">
-                    <i class="bx bxl-github"></i>
-                  </a>
-                  <a href="#" class="social-link" aria-label="Twitter">
-                    <i class="bx bxl-twitter"></i>
-                  </a>
-                  <a href="#" class="social-link" aria-label="Instagram">
-                    <i class="bx bxl-instagram"></i>
-                  </a>
+            <div class="contact-details">
+              <!-- Ubicación -->
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="bx bx-map"></i>
+                </div>
+                <div class="contact-content">
+                  <h4>Ubicación</h4>
+                  <span class="contact-text">Orocué, Casanare, Colombia</span>
+                  <span class="contact-timezone">Zona Horaria: GMT-5</span>
                 </div>
               </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Formulario de contacto-->
-        <article class="contact-form">
-          <h3>Formulario de Contacto</h3>
-          <form action="submit" method="post" class="form">
-            <fieldset>
-              <div class="form-group">
-                <label for="name">Nombre:</label>
-                <input type="text" id="name" name="name" required />
-              </div>
+          <!-- Formulario de contacto -->
+          <article class="contact-form">
+            <h3>Formulario de Contacto</h3>
+            <p class="form-notice">
+              Aviso: El envío del formulario se encuentra temporalmente en mantenimiento mientras se integra el servidor de correo.
+            </p>
+            <form class="form">
+              <fieldset>
+                <legend>Información del remitente</legend>
 
-              <div class="form-group">
-                <label for="email">Correo Electrónico:</label>
-                <input type="email" id="email" name="email" required />
-              </div>
+                <div class="form-group">
+                  <label for="name">Nombre:</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    pattern="[A-Za-zÁÉÍÓÚáéíóúñÑ]+( [A-Za-zÁÉÍÓÚáéíóúñÑ]+)*"
+                  />
+                </div>
 
-              <div class="form-group">
-                <label for="reason">Motivo de Contacto:</label>
-                <select id="reason" name="reason" required>
-                  <option value="Selecciona un motivo" disabled selected>
-                    Selecciona un motivo
-                  </option>
-                  <option value="inquiry">Consulta</option>
-                  <option value="feedback">Sugerencia</option>
-                  <option value="complaint">Queja</option>
-                  <option value="project">Propuesta de Proyecto</option>
-                  <option value="other">Otro</option>
-                </select>
-              </div>
+                <div class="form-group">
+                  <label for="email">Correo Electrónico:</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+              </fieldset>
 
-              <div class="form-group">
-                <label for="message">Mensaje:</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  required
-                  placeholder="Escribe tu mensaje aquí..."
-                ></textarea>
-              </div>
+              <fieldset>
+                <legend>Contenido del mensaje</legend>
 
-              <button type="submit" class="btn-submit">Enviar Mensaje</button>
-            </fieldset>
-          </form>
-        </article>
+                <div class="form-group">
+                  <label for="reason">Motivo de Contacto:</label>
+                  <select id="reason" name="reason" required>
+                    <option value="" disabled selected>
+                      Selecciona un motivo
+                    </option>
+                    <option value="cv">Solicitud de Currículum (CV)</option>
+                    <option value="inquiry">Consulta</option>
+                    <option value="feedback">Sugerencia</option>
+                    <option value="complaint">Queja</option>
+                    <option value="project">Propuesta de Proyecto</option>
+                    <option value="other">Otro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Mensaje:</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    placeholder="Escribe tu mensaje aquí..."
+                  ></textarea>
+                </div>
+              </fieldset>
+
+              <!-- Campo trampa (anti-bots honeypot) -->
+              <p class="campo-trampa">
+                <label for="website">Si eres humano, deja este campo vacío:</label>
+                <input
+                  type="text"
+                  id="website"
+                  name="website"
+                  autocomplete="off"
+                />
+              </p>
+
+              <button type="submit" class="btn-submit" disabled>
+                Envío en mantenimiento
+              </button>
+            </form>
+          </article>
+        </div>
       </section>
-    </section>
+    </main>
 
     <footer>
-      <p>&copy; LUIS EDUARDO -  todos los derechos reservados</p>
+      <p>&copy; LUIS EDUARDO - todos los derechos reservados</p>
     </footer>
   </body>
 </html>
